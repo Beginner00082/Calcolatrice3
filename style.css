@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+.calculator {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 360px;
+    border: 1px solid #e0e0e0;
+}
+
+/* MUSIC PLAYER STYLES */
+.music-player {
+    margin-bottom: 16px;
+}
+
+.music-toggle {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: #000000;
+    color: #ffffff;
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    margin-bottom: 12px;
+}
+
+.music-toggle:hover {
+    background: #222222;
+    transform: translateY(-1px);
+}
+
+.music-controls {
+    background: #f8f8f8;
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid #eeeeee;
+    display: none;
+    animation: slideDown 0.2s ease;
+}
+
+.music-controls.active {
+    display: block;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.song-info {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #666666;
+    margin-bottom: 10px;
+    font-weight: 300;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.controls-row {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    align-items: center;
+}
+
+.control-btn {
+    border: none;
+    outline: none;
+    background: #ffffff;
+    color: #000000;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    border: 1px solid #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.control-btn:hover {
+    background: #000000;
+    color: #ffffff;
+    transform: scale(1.05);
+}
+
+.control-btn:active {
+    transform: scale(0.95);
+}
+
+.play-btn {
+    width: 44px;
+    height: 44px;
+    font-size: 1rem;
+    background: #000000;
+    color: #ffffff;
+}
+
+.play-btn:hover {
+    background: #222222;
+}
+
+.display {
+    background: #000;
+    border-radius: 16px;
+    padding: 24px 20px;
+    margin-bottom: 20px;
+    text-align: right;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    overflow: hidden;
+}
+
+.operation {
+    color: #888888;
+    font-size: 1rem;
+    font-weight: 300;
+    min-height: 24px;
+    margin-bottom: 8px;
+    opacity: 0.8;
+}
+
+.result {
+    color: #ffffff;
+    font-size: 3rem;
+    font-weight: 300;
+    line-height: 1;
+    transition: font-size 0.2s ease;
+}
+
+.result.small {
+    font-size: 2rem;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    border: none;
+    outline: none;
+    background: #f8f8f8;
+    color: #000000;
+    border-radius: 16px;
+    padding: 0;
+    height: 64px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid #eeeeee;
+}
+
+.btn:hover {
+    background: #efefef;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.btn:active {
+    transform: translateY(0);
+    background: #e5e5e5;
+    transition: all 0.05s ease;
+}
+
+.operator {
+    background: #000000;
+    color: #ffffff;
+    border: 1px solid #000000;
+}
+
+.operator:hover {
+    background: #222222;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.operator:active {
+    background: #000000;
+}
+
+.function {
+    background: #e8e8e8;
+    color: #000000;
+    font-size: 1.2rem;
+}
+
+.equals {
+    background: #000000;
+    color: #ffffff;
+    border: 1px solid #000000;
+}
+
+.equals:hover {
+    background: #222222;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.result-update {
+    animation: fadeIn 0.2s ease;
+  }
